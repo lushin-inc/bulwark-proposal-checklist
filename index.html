@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ========================================================================
+     BEFORE DEPLOYING: Replace YOUR-USERNAME and YOUR-REPO in the og:url and
+     og:image tags below with your actual GitHub Pages URL.
+     Example: https://danrlushin.github.io/bulwark-checklist/
+     ======================================================================== -->
+
+<title>What We Need Before We Quote | Lushin × Bulwark</title>
+<meta name="description" content="A quote is something a prospect earns. Five things need to be true before we put pen to paper: Pain, Decision, Budget, Timeline, and Clear Next Steps.">
+<meta name="author" content="Lushin">
+<meta name="theme-color" content="#21245C">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/">
+<meta property="og:title" content="What We Need Before We Quote">
+<meta property="og:description" content="A quote is something a prospect earns. Five things need to be true before we put pen to paper: Pain, Decision, Budget, Timeline, and Clear Next Steps.">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lushin qualification checklist — What We Need Before We Quote. Pain, Decision, Budget, Timeline, Next Steps.">
+<meta property="og:site_name" content="Lushin">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/">
+<meta name="twitter:title" content="What We Need Before We Quote">
+<meta name="twitter:description" content="A quote is something a prospect earns. Five things need to be true before we put pen to paper.">
+<meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/og-image.png">
+<meta name="twitter:image:alt" content="Lushin qualification checklist — What We Need Before We Quote.">
+
+<!-- Favicon (inline SVG, no separate file needed) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2300ADED'/%3E%3Cpath d='M9 16 l5 5 l9 -10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --stable: #21245C;
+    --fresh: #00ADED;
+    --energetic: #0045C2;
+    --passionate: #E34554;
+    --fireball: #F05A28;
+    --limitless: #FAB040;
+    --black: #000000;
+    --gray: #EDEDED;
+    --gray-mid: #C9CCD4;
+    --gray-text: #333333;
+    --subtle: #666666;
+    --white: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--gray);
+    color: var(--gray-text);
+    padding: 48px 24px;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(33, 36, 92, 0.08);
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--stable);
+    color: var(--white);
+    padding: 48px 56px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 220px;
+    height: 100%;
+    background: radial-gradient(circle at 100% 0%, rgba(0, 173, 237, 0.35), transparent 65%);
+    pointer-events: none;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--fresh);
+    font-weight: 600;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header h1 {
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.15;
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header .intro {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.55;
+    max-width: 620px;
+    opacity: 0.92;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header .intro strong {
+    font-weight: 600;
+    color: var(--fresh);
+  }
+
+  /* PROGRESS BAR */
+  .progress-strip {
+    background: var(--gray);
+    padding: 14px 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--fresh);
+  }
+
+  .progress-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--subtle);
+    font-weight: 500;
+  }
+
+  .progress-count {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--stable);
+  }
+
+  .progress-count .count-current {
+    color: var(--fresh);
+    font-size: 18px;
+  }
+
+  /* CARDS */
+  .cards {
+    padding: 40px 56px 24px;
+  }
+
+  .card {
+    border: 1.5px solid var(--gray);
+    border-radius: 12px;
+    padding: 26px 28px 24px;
+    margin-bottom: 20px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    position: relative;
+  }
+
+  .card:hover {
+    border-color: var(--fresh);
+    box-shadow: 0 4px 16px rgba(0, 173, 237, 0.08);
+  }
+
+  .card.complete {
+    border-color: var(--fresh);
+    background: linear-gradient(180deg, rgba(0, 173, 237, 0.03), transparent);
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .card-number {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--stable);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 18px;
+    flex-shrink: 0;
+    transition: background 0.3s;
+  }
+
+  .card.complete .card-number {
+    background: var(--fresh);
+  }
+
+  .card-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--stable);
+    letter-spacing: -0.3px;
+  }
+
+  .card-items {
+    list-style: none;
+    padding-left: 62px;
+  }
+
+  .item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 10px 0;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 6px;
+    transition: background 0.15s;
+  }
+
+  .item:hover {
+    background: rgba(0, 173, 237, 0.04);
+  }
+
+  .checkbox {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--gray-mid);
+    border-radius: 5px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    background: var(--white);
+  }
+
+  .item.checked .checkbox {
+    background: var(--fresh);
+    border-color: var(--fresh);
+  }
+
+  .checkbox svg {
+    width: 14px;
+    height: 14px;
+    stroke: var(--white);
+    stroke-width: 3;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+
+  .item.checked .checkbox svg {
+    opacity: 1;
+  }
+
+  .item-text {
+    flex: 1;
+    padding-top: 1px;
+  }
+
+  .item-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--stable);
+    margin-bottom: 2px;
+    transition: text-decoration 0.2s;
+  }
+
+  .item.checked .item-title {
+    text-decoration: line-through;
+    text-decoration-color: var(--fresh);
+    text-decoration-thickness: 1.5px;
+  }
+
+  .item-sub {
+    font-size: 13.5px;
+    color: var(--subtle);
+    font-weight: 300;
+    line-height: 1.45;
+  }
+
+  /* FINAL CALLOUT */
+  .callout {
+    margin: 8px 56px 40px;
+    background: var(--stable);
+    color: var(--white);
+    padding: 24px 28px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .callout-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--fresh);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  .callout-text h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .callout-text p {
+    font-size: 14px;
+    font-weight: 300;
+    opacity: 0.9;
+    line-height: 1.5;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 22px 56px 32px;
+    border-top: 1px solid var(--gray);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: var(--subtle);
+    letter-spacing: 0.3px;
+  }
+
+  .footer .brand {
+    font-weight: 500;
+    color: var(--stable);
+  }
+
+  .reset-btn {
+    background: transparent;
+    border: 1.5px solid var(--gray-mid);
+    color: var(--subtle);
+    padding: 7px 16px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .reset-btn:hover {
+    border-color: var(--fresh);
+    color: var(--fresh);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    body { padding: 16px 8px; }
+    .header { padding: 36px 28px 32px; }
+    .header h1 { font-size: 28px; }
+    .progress-strip { padding: 12px 28px; }
+    .cards { padding: 28px 20px 16px; }
+    .card { padding: 20px 18px; }
+    .card-items { padding-left: 0; margin-top: 8px; }
+    .callout { margin: 8px 20px 28px; padding: 20px; flex-direction: column; align-items: flex-start; text-align: left; }
+    .footer { padding: 20px 28px; flex-direction: column; gap: 12px; text-align: center; }
+  }
+
+  @media print {
+    body { background: var(--white); padding: 0; }
+    .page { box-shadow: none; border-radius: 0; }
+    .reset-btn { display: none; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <div class="header">
+      <span class="eyebrow">Prospect Qualification Checklist</span>
+      <h1>What We Need<br>Before We Quote</h1>
+      <p class="intro">A quote is something a prospect <strong>earns</strong>. Before we put pen to paper, these five things need to be true. If they're not, we're not ready — and neither is the deal.</p>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="progress-strip">
+      <span class="progress-label">Qualification Status</span>
+      <span class="progress-count">
+        <span class="count-current" id="countCurrent">0</span> / <span id="countTotal">11</span> confirmed
+      </span>
+    </div>
+
+    <!-- CARDS -->
+    <div class="cards">
+
+      <!-- PAIN -->
+      <div class="card" data-card="pain">
+        <div class="card-header">
+          <div class="card-number">1</div>
+          <div class="card-title">Pain</div>
+        </div>
+        <ul class="card-items">
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">What's the problem?</div>
+              <div class="item-sub">Named clearly, in their words — not our assumption.</div>
+            </div>
+          </li>
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">Why it matters</div>
+              <div class="item-sub">Personal and business reasons they care enough to act.</div>
+            </div>
+          </li>
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">What impact it's having</div>
+              <div class="item-sub">Quantified where possible — cost, time, risk, opportunity.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- DECISION -->
+      <div class="card" data-card="decision">
+        <div class="card-header">
+          <div class="card-number">2</div>
+          <div class="card-title">Decision</div>
+        </div>
+        <ul class="card-items">
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">How they make decisions</div>
+              <div class="item-sub">The process: who's involved, what steps, in what order.</div>
+            </div>
+          </li>
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">What matters to each person involved</div>
+              <div class="item-sub">The criteria — what each stakeholder cares about and why.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- BUDGET -->
+      <div class="card" data-card="budget">
+        <div class="card-header">
+          <div class="card-number">3</div>
+          <div class="card-title">Budget</div>
+        </div>
+        <ul class="card-items">
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">They have a budget</div>
+              <div class="item-sub">You uncovered it — they didn't just nod when you asked.</div>
+            </div>
+          </li>
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">Price flinch / bracket</div>
+              <div class="item-sub">You've tested a number. You know where they break.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- TIMELINE -->
+      <div class="card" data-card="timeline">
+        <div class="card-header">
+          <div class="card-number">4</div>
+          <div class="card-title">Timeline</div>
+        </div>
+        <ul class="card-items">
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">What's their timeline?</div>
+              <div class="item-sub">A real date — not "soon," not "ASAP," not "Q-whatever."</div>
+            </div>
+          </li>
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">What's driving it?</div>
+              <div class="item-sub">The forcing function. Without one, the date will slip.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- NEXT STEPS -->
+      <div class="card" data-card="nextsteps">
+        <div class="card-header">
+          <div class="card-number">5</div>
+          <div class="card-title">Clear Next Steps</div>
+        </div>
+        <ul class="card-items">
+          <li class="item">
+            <div class="checkbox"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <div class="item-text">
+              <div class="item-title">On the calendar</div>
+              <div class="item-sub">Specific date, specific time, specific people. Booked.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- CALLOUT -->
+    <div class="callout">
+      <div class="callout-icon">✓</div>
+      <div class="callout-text">
+        <h3>All five boxes checked? You've earned the right to quote.</h3>
+        <p>Missing one? That's your next conversation — not your next proposal.</p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div><span class="brand">Prepared by Lushin</span> &nbsp;·&nbsp; Qualification Checklist for Bulwark</div>
+      <button class="reset-btn" onclick="resetChecklist()">Reset</button>
+    </div>
+  </div>
+
+<script>
+  const items = document.querySelectorAll('.item');
+  const countCurrent = document.getElementById('countCurrent');
+  const countTotal = document.getElementById('countTotal');
+  countTotal.textContent = items.length;
+
+  function updateCount() {
+    const checked = document.querySelectorAll('.item.checked').length;
+    countCurrent.textContent = checked;
+
+    // Update card completion states
+    document.querySelectorAll('.card').forEach(card => {
+      const cardItems = card.querySelectorAll('.item');
+      const cardChecked = card.querySelectorAll('.item.checked');
+      if (cardItems.length === cardChecked.length) {
+        card.classList.add('complete');
+      } else {
+        card.classList.remove('complete');
+      }
+    });
+  }
+
+  items.forEach(item => {
+    item.addEventListener('click', () => {
+      item.classList.toggle('checked');
+      updateCount();
+    });
+  });
+
+  function resetChecklist() {
+    items.forEach(item => item.classList.remove('checked'));
+    updateCount();
+  }
+</script>
+</body>
+</html>
